@@ -1,4 +1,4 @@
-NAME ?= Bloss-Shine
+NAME ?= Sleepy-Reborn
 DATE := $(shell date "+%d%m%Y-%I%M")
 CODE := EOL
 VERSION := 4.9-$(LINUX_VERSION)
